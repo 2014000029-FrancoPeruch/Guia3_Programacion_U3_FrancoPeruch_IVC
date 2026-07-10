@@ -1,0 +1,14 @@
+C:\Users\frank\OneDrive\Escritorio\Programación\Guia2_Inventario_FrancoPeruch\Guia2_Inventario_FrancoPeruch\obj\Debug\net10.0\Guia2_Inventario_FrancoPeruch.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\frank\OneDrive\Escritorio\Programación\Guia2_Inventario_FrancoPeruch\Guia2_Inventario_FrancoPeruch\obj\Debug\net10.0\Guia2_Inventario_FrancoPeruch.AssemblyInfoInputs.cache
+C:\Users\frank\OneDrive\Escritorio\Programación\Guia2_Inventario_FrancoPeruch\Guia2_Inventario_FrancoPeruch\obj\Debug\net10.0\Guia2_Inventario_FrancoPeruch.AssemblyInfo.cs
+C:\Users\frank\OneDrive\Escritorio\Programación\Guia2_Inventario_FrancoPeruch\Guia2_Inventario_FrancoPeruch\obj\Debug\net10.0\Guia2_Inventario_FrancoPeruch.csproj.CoreCompileInputs.cache
+C:\Users\frank\OneDrive\Escritorio\Programación\Guia2_Inventario_FrancoPeruch\Guia2_Inventario_FrancoPeruch\bin\Debug\net10.0\Guia2_Inventario_FrancoPeruch.exe
+C:\Users\frank\OneDrive\Escritorio\Programación\Guia2_Inventario_FrancoPeruch\Guia2_Inventario_FrancoPeruch\bin\Debug\net10.0\Guia2_Inventario_FrancoPeruch.deps.json
+C:\Users\frank\OneDrive\Escritorio\Programación\Guia2_Inventario_FrancoPeruch\Guia2_Inventario_FrancoPeruch\bin\Debug\net10.0\Guia2_Inventario_FrancoPeruch.runtimeconfig.json
+C:\Users\frank\OneDrive\Escritorio\Programación\Guia2_Inventario_FrancoPeruch\Guia2_Inventario_FrancoPeruch\bin\Debug\net10.0\Guia2_Inventario_FrancoPeruch.dll
+C:\Users\frank\OneDrive\Escritorio\Programación\Guia2_Inventario_FrancoPeruch\Guia2_Inventario_FrancoPeruch\bin\Debug\net10.0\Guia2_Inventario_FrancoPeruch.pdb
+C:\Users\frank\OneDrive\Escritorio\Programación\Guia2_Inventario_FrancoPeruch\Guia2_Inventario_FrancoPeruch\obj\Debug\net10.0\Guia2_Inventario_FrancoPeruch.dll
+C:\Users\frank\OneDrive\Escritorio\Programación\Guia2_Inventario_FrancoPeruch\Guia2_Inventario_FrancoPeruch\obj\Debug\net10.0\refint\Guia2_Inventario_FrancoPeruch.dll
+C:\Users\frank\OneDrive\Escritorio\Programación\Guia2_Inventario_FrancoPeruch\Guia2_Inventario_FrancoPeruch\obj\Debug\net10.0\Guia2_Inventario_FrancoPeruch.pdb
+C:\Users\frank\OneDrive\Escritorio\Programación\Guia2_Inventario_FrancoPeruch\Guia2_Inventario_FrancoPeruch\obj\Debug\net10.0\Guia2_Inventario_FrancoPeruch.genruntimeconfig.cache
+C:\Users\frank\OneDrive\Escritorio\Programación\Guia2_Inventario_FrancoPeruch\Guia2_Inventario_FrancoPeruch\obj\Debug\net10.0\ref\Guia2_Inventario_FrancoPeruch.dll
